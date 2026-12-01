@@ -64,6 +64,10 @@ Open the HTML report of the last run with:
 npm run test:report
 ```
 
+## Note about the test target
+
+JSONPlaceholder is a fake API for testing. It accepts incomplete data and does not persist writes, so a test such as "POST with incomplete data returns 201" documents how this fake API behaves; a real API should reject such a request.
+
 ## Continuous integration
 
 `.github/workflows/api-tests.yml` runs the tests on every push and pull request
