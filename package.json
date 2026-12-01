@@ -1,15 +1,15 @@
 {
   "name": "api-automation-tests",
   "version": "1.0.0",
-  "description": "",
+  "description": "REST API automation tests with Playwright, TypeScript and Zod",
   "main": "index.js",
   "scripts": {
     "test": "playwright test",
     "test:report": "playwright show-report"
   },
   "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "author": "ZahraMost",
+  "license": "MIT",
   "type": "commonjs",
   "devDependencies": {
     "@playwright/test": "^1.65.0",
